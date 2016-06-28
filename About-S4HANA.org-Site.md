@@ -17,8 +17,8 @@ And finally, we decide to have 2 separate web sites for the analytics:
 * https://www.sapdatasheet.org and its affiliate sites for SAP ERP EhP8 and bellow
 * https://www.s4hana.org site for SAP S4HANA 1511 and above
 
-PAM for ERP EhP8:
+PAM for ERP EhP8 (as of June 2016):
 ![PAM ERP EhP8](https://raw.githubusercontent.com/sapdatasheet/s4hana/master/wiki/image/PAM-ERP-Ehp8.png)
 
-PAM for S/4HANA 1511 on promise
+PAM for S/4HANA 1511 on promise (as of June 2016)
 ![PAM S/4HANA 1511](https://raw.githubusercontent.com/sapdatasheet/s4hana/master/wiki/image/PAM-S4HANA-1511.png)
