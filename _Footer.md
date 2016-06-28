@@ -1,0 +1,1 @@
+S/4HANA, the next-generation business suite designed to help us run simple in the digital economy
