@@ -29,6 +29,12 @@ Required Software
 * SAP NetWeaver Server Base
 * SAP Application Server Base
 
+{|
+| [https://github.com/sapdatasheet/s4hana/blob/master/wiki/image/sls11sp4vm/a1.Partitioner.png]
+|-
+|caption
+|}
+
 == SUSE Configuration ==
 
 * root
