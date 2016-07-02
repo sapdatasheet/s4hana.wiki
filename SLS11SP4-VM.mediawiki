@@ -1,0 +1,107 @@
+This document describes how to install SUSE Linux Enterprise Server 11 sp4. 
+
+==  VM Settings  ==
+
+Change your BIOS settings, ensure the visualization is enabled.
+Create an new VM with the following settings
+
+* Disk Format - Use the .vmdk file format
+* RAM - 32GB, or based on your hardware
+* Hard Drive - 1152GB (1TB + 128GB), or based on your requirement
+* CPU - 4, or based on your hardware.
+* Display Video Memory - 128 MB
+
+== SUSE Installation ==
+
+See
+* SUSE document: [https://www.suse.com/documentation/sles_for_sap/]
+* SUSE document: [https://www.suse.com/documentation/sles_for_sap/singlehtml/sles_for_sap_guide/sles_for_sap_guide.html]
+* SAP Note: [https://service.sap.com/sap/support/notes/1597355]
+
+Partition
+* Swap size 128 GB (at least 2 times of RAM size)
+* Root size 1 TB (all of the rest)
+
+Required Software
+* C/C++ Compiler and Tools - used by VBoX Additional Package
+* SAP Business One Server Base
+* SAP HANA Server Base
+* SAP NetWeaver Server Base
+* SAP Application Server Base
+
+== SUSE Configuration ==
+
+* root
+** password: 123456
+* Homename and Domain Name
+** sle11sp4sap
+**  site
+* Network configuration
+** Firewall - Disabled
+** VNC Remote Administration - Enabled
+* Novell Customer Center
+** Config later
+* New Local User
+** admin / 123456
+
+Reboot, then install
+* VirtualBox Guest Additions
+
+== Update Network Settings ==
+
+This is required by SAP installation.
+
+* Get the virtual machine settings via the commands bellow
+** Note. The result could be different for different machines
+* In the following example:
+** IP address: 10.0.2.15
+** Mask: 255.255.255.0
+** Default gateway: 10.0.2.2
+
+<pre>
+sle11sp4sap:~/Desktop # ifconfig
+eth0      Link encap:Ethernet  HWaddr 08:00:27:22:26:C6  
+          inet addr:10.0.2.15  Bcast:10.0.2.255  Mask:255.255.255.0
+          inet6 addr: fe80::a00:27ff:fe22:26c6/64 Scope:Link
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:17 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:35 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:2663 (2.6 Kb)  TX bytes:2815 (2.7 Kb)
+
+lo        Link encap:Local Loopback  
+          inet addr:127.0.0.1  Mask:255.0.0.0
+          inet6 addr: ::1/128 Scope:Host
+          UP LOOPBACK RUNNING  MTU:16436  Metric:1
+          RX packets:10396 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:10396 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:49202286 (46.9 Mb)  TX bytes:49202286 (46.9 Mb)
+
+</pre>
+<pre>
+sle11sp4sap:~/Desktop # route
+Kernel IP routing table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+10.0.2.0        *               255.255.255.0   U     0      0        0 eth0
+link-local      *               255.255.0.0     U     0      0        0 eth0
+loopback        *               255.0.0.0       U     0      0        0 lo
+default         10.0.2.2        0.0.0.0         UG    0      0        0 eth0
+</pre>
+
+In YaST2 'Network Settings'
+* Disable DHCP
+* Choose 'Statically assigned IP Address', using the settings above
+* Go to 'Hostname/DNS' tab, set Name Server
+** Name Server 1 = 8.8.8.8
+** Name Server 1 = 4.2.2.1
+* Go to 'Routing' tab
+** Set Default Gateway, as above
+
+reboot to take effect.
+Use Firfox to test if network is working correctly.
+
+== Done ==
+
+Backup the VM for later use
+
