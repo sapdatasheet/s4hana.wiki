@@ -29,11 +29,10 @@ Required Software
 * SAP NetWeaver Server Base
 * SAP Application Server Base
 
-{|
-| [https://github.com/sapdatasheet/s4hana/blob/master/wiki/image/sls11sp4vm/a1.Partitioner.png]
-|-
-|caption
-|}
+Screen shots
+* [https://github.com/sapdatasheet/s4hana/blob/master/wiki/image/sls11sp4vm/a1.Partitioner.png]
+* [https://github.com/sapdatasheet/s4hana/blob/master/wiki/image/sls11sp4vm/a2.SoftwareSelection.png]
+* [https://github.com/sapdatasheet/s4hana/blob/master/wiki/image/sls11sp4vm/a3.InstallationSettings.png]
 
 == SUSE Configuration ==
 
@@ -50,8 +49,19 @@ Required Software
 * New Local User
 ** admin / 123456
 
+Screen shots
+* [https://github.com/sapdatasheet/s4hana/blob/master/wiki/image/sls11sp4vm/b1.NetworkConfiguration.png]
+* [https://github.com/sapdatasheet/s4hana/blob/master/wiki/image/sls11sp4vm/b2.NetoworkServiceConfiguration.png]
+* [https://github.com/sapdatasheet/s4hana/blob/master/wiki/image/sls11sp4vm/b3.NewLocalUser.png]
+
+
+
 Reboot, then install
 * VirtualBox Guest Additions
+
+Screen shots
+* [https://github.com/sapdatasheet/s4hana/blob/master/wiki/image/sls11sp4vm/c.VirtualBoxGuestAdditons.png]
+
 
 == Update Network Settings ==
 
@@ -106,6 +116,11 @@ In YaST2 'Network Settings'
 
 reboot to take effect.
 Use Firfox to test if network is working correctly.
+
+Screen shots
+* [https://github.com/sapdatasheet/s4hana/blob/master/wiki/image/sls11sp4vm/d1.Netwrok-Address.png]
+* [https://github.com/sapdatasheet/s4hana/blob/master/wiki/image/sls11sp4vm/d2.Network-HostnameDNS.png]
+* [https://github.com/sapdatasheet/s4hana/blob/master/wiki/image/sls11sp4vm/d3.Network-Routing.png]
 
 == Done ==
 
