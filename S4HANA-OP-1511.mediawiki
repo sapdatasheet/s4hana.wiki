@@ -1,2 +1,24 @@
-This page describes installation of SAP S/4HANA On-Premise 1511 SR1
+This page describes installation of SAP S/4HANA On-Premise 1511 SR1 in the VM
 
+* <code>cd /media/sf_swdc/SWDC-SWPM/SWPM10SP17_2-20009701-unzip</code>
+* <code>su root</code>
+* <code>./sapinst</code>
+
+* <code></code>
+* <code></code>
+* <code></code>
+* <code></code>
+* <code></code>
+* <code></code>
+* <code></code>
+* <code></code>
+* <code></code>
+* <code></code>
+* <code></code>
+* <code></code>
+* <code></code>
+* <code></code>
+* <code></code>
+* <code></code>
+* <code></code>
+* <code></code>
