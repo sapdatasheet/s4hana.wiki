@@ -22,4 +22,8 @@ Steps
 Reference
 * [http://darrylgriffiths.blogspot.com/2014/03/howto-install-sap-hana-into-vm-in-less.html HowTo: Install SAP HANA into a VM in less than 30 minutes]
 
+Disable the transparent huge pages:
+* <code></code>
+
+* <code></code>
 
