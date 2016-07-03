@@ -75,34 +75,33 @@ This is required by SAP installation.
 ** Default gateway: 10.0.2.2
 
 <pre>
-sle11sp4sap:~/Desktop # ifconfig
-eth0      Link encap:Ethernet  HWaddr 08:00:27:22:26:C6  
+sle11sp4sap:~ # ifconfig
+eth0      Link encap:Ethernet  HWaddr 08:00:27:42:83:58  
           inet addr:10.0.2.15  Bcast:10.0.2.255  Mask:255.255.255.0
-          inet6 addr: fe80::a00:27ff:fe22:26c6/64 Scope:Link
+          inet6 addr: fe80::a00:27ff:fe42:8358/64 Scope:Link
           UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
-          RX packets:17 errors:0 dropped:0 overruns:0 frame:0
-          TX packets:35 errors:0 dropped:0 overruns:0 carrier:0
+          RX packets:13 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:25 errors:0 dropped:0 overruns:0 carrier:0
           collisions:0 txqueuelen:1000 
-          RX bytes:2663 (2.6 Kb)  TX bytes:2815 (2.7 Kb)
+          RX bytes:2612 (2.5 Kb)  TX bytes:2439 (2.3 Kb)
 
 lo        Link encap:Local Loopback  
           inet addr:127.0.0.1  Mask:255.0.0.0
           inet6 addr: ::1/128 Scope:Host
           UP LOOPBACK RUNNING  MTU:16436  Metric:1
-          RX packets:10396 errors:0 dropped:0 overruns:0 frame:0
-          TX packets:10396 errors:0 dropped:0 overruns:0 carrier:0
+          RX packets:14 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:14 errors:0 dropped:0 overruns:0 carrier:0
           collisions:0 txqueuelen:0 
-          RX bytes:49202286 (46.9 Mb)  TX bytes:49202286 (46.9 Mb)
-
+          RX bytes:820 (820.0 b)  TX bytes:820 (820.0 b)
 </pre>
 <pre>
-sle11sp4sap:~/Desktop # route
+sle11sp4sap:~ # route
 Kernel IP routing table
 Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
-10.0.2.0        *               255.255.255.0   U     0      0        0 eth0
-link-local      *               255.255.0.0     U     0      0        0 eth0
-loopback        *               255.0.0.0       U     0      0        0 lo
 default         10.0.2.2        0.0.0.0         UG    0      0        0 eth0
+10.0.2.0        *               255.255.255.0   U     0      0        0 eth0
+loopback        *               255.0.0.0       U     0      0        0 lo
+link-local      *               2
 </pre>
 
 In YaST2 'Network Settings'
