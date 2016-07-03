@@ -1,0 +1,25 @@
+This page describes how to install SAP HANA Database in the VM.
+
+= Prepare HANA Installation ISO file =
+
+Reference
+* [http://askubuntu.com/questions/136165/how-to-create-iso-images]
+
+
+In order to make the VM file as small as possible, we create an ISO containing the HANA DB installation files.
+
+Steps
+* Extract the HANA Installation package files from [https://support.sap.com] SWDC site
+* Install ISO File Editor
+** On Ubuntu, use Brasero: <code>sudo apt install brasero<code>
+* Create an ISO file containing the following 2 folders
+** /HANA-SPS12/51050846/DATA_UNITS/HDB_SERVER_LINUX_X86_64
+** /HANA-SPS12/51050846/DATA_UNITS/HDB_STUDIO_LINUX_X86_64
+* Note. we only need these 2 folders although there are a lot of others
+
+= Install HANA DB Server =
+
+Reference
+* [http://darrylgriffiths.blogspot.com/2014/03/howto-install-sap-hana-into-vm-in-less.html HowTo: Install SAP HANA into a VM in less than 30minutes]
+
+
