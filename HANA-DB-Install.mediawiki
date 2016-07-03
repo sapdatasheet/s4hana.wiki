@@ -11,7 +11,7 @@ In order to make the VM file as small as possible, we create an ISO containing t
 Steps
 * Extract the HANA Installation package files from [https://support.sap.com] SWDC site
 * Install ISO File Editor
-** On Ubuntu, use Brasero: <code>sudo apt install brasero<code>
+** On Ubuntu, use Brasero: <code>sudo apt install brasero</code>
 * Create an ISO file containing the following 2 folders
 ** /HANA-SPS12/51050846/DATA_UNITS/HDB_SERVER_LINUX_X86_64
 ** /HANA-SPS12/51050846/DATA_UNITS/HDB_STUDIO_LINUX_X86_64
