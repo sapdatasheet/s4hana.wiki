@@ -1,9 +1,9 @@
 This page describes how to install SAP HANA Database in the VM.
 
-= Install HANA DB Server =
-
-Reference
+== Reference ==
 * [http://darrylgriffiths.blogspot.com/2014/03/howto-install-sap-hana-into-vm-in-less.html HowTo: Install SAP HANA into a VM in less than 30 minutes]
+
+== Prepare ==
 
 In Virtual Box, Create Share Folder for Installation Package
 * After reboot, it will be loaded in <code>/media/</code> folder
@@ -11,11 +11,7 @@ In Virtual Box, Create Share Folder for Installation Package
 Disable the transparent huge pages:
 * <code>echo never > /sys/kernel/mm/transparent_hugepage/enabled</code>
 
-Mount the HANA Installer file ISO file to VM
-* <code>cd /media/HANA_SPS12</code>
-* <code>ls</code> - verify the contents exist
-
-Install HANA DB
+== Install HANA DB ==
 * <code>cd /media/sf_DATA_UNITS/HDB_SERVER_LINUX_X86_64</code>
 * <code>./hdbinst --ignore=check_diskspace,check_min_mem</code>
 ** Enter SAP HANA System ID: <code>H10</code>
@@ -43,7 +39,7 @@ Do you want to continue? (y/n): y
 </pre>
 * It will take several minutes for the installation. 
 
-Install HANA Studio
+== Install HANA Studio ==
 * <code>cd /media/sf_DATA_UNITS/HDB_STUDIO_LINUX_X86_64</code>
 * <code>./hdbinst</code>
 ** Accept all default settings
