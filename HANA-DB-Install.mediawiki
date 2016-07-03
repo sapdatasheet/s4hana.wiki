@@ -1,29 +1,84 @@
 This page describes how to install SAP HANA Database in the VM.
 
-= Prepare HANA Installation ISO file =
-
-Reference
-* [http://askubuntu.com/questions/136165/how-to-create-iso-images]
-
-
-In order to make the VM file as small as possible, we create an ISO containing the HANA DB installation files.
-
-Steps
-* Extract the HANA Installation package files from [https://support.sap.com] SWDC site
-* Install ISO File Editor
-** On Ubuntu, use Brasero: <code>sudo apt install brasero</code>
-* Create an ISO file containing the following 2 folders
-** /HANA-SPS12/51050846/DATA_UNITS/HDB_SERVER_LINUX_X86_64
-** /HANA-SPS12/51050846/DATA_UNITS/HDB_STUDIO_LINUX_X86_64
-* Note. we only need these 2 folders although there are a lot of others
-
 = Install HANA DB Server =
 
 Reference
 * [http://darrylgriffiths.blogspot.com/2014/03/howto-install-sap-hana-into-vm-in-less.html HowTo: Install SAP HANA into a VM in less than 30 minutes]
 
-Disable the transparent huge pages:
-* <code></code>
+In Virtual Box, Create Share Folder for Installation Package
+* After reboot, it will be loaded in <code>/media/</code> folder
 
-* <code></code>
+Disable the transparent huge pages:
+* <code>echo never > /sys/kernel/mm/transparent_hugepage/enabled</code>
+
+Mount the HANA Installer file ISO file to VM
+* <code>cd /media/HANA_SPS12</code>
+* <code>ls</code> - verify the contents exist
+
+Install HANA DB
+* <code>cd /media/sf_DATA_UNITS/HDB_SERVER_LINUX_X86_64</code>
+* <code>./hdbinst --ignore=check_diskspace,check_min_mem</code>
+** Enter SAP HANA System ID: <code>H10</code>
+** Enter Instance Number: <code>10</code>
+** Select Database Mode / Enter Index [1]: <code>1</code> (single_container)
+** Select System Usage / Enter Index [4]: <code>4</code> (custom)
+** Enter System Administrator (h10adm) Password: <code>Hana123456</code>
+** Enter Database User (SYSTEM) Password: <code>Hana123456</code>
+<pre>
+Summary before execution:
+   Installation Path: /hana/shared
+   SAP HANA System ID: H10
+   Instance Number: 10
+   Database Mode: single_container
+   System Usage: custom
+   System Administrator Home Directory: /usr/sap/H10/home
+   System Administrator Login Shell: /bin/sh
+   System Administrator User ID: 1001
+   ID of User Group (sapsys): 79
+   Location of Data Volumes: /hana/shared/H10/global/hdb/data
+   Location of Log Volumes: /hana/shared/H10/global/hdb/log
+   Local Host Name: sle11sp4sap
+
+Do you want to continue? (y/n): y
+</pre>
+* It will take several minutes for the installation. 
+
+Install HANA Studio
+* <code>cd /media/sf_DATA_UNITS/HDB_STUDIO_LINUX_X86_64</code>
+* <code>./hdbinst</code>
+** Accept all default settings
+<pre>
+Install SAP HANA Studio
+   Target path to which SAP HANA Studio repository should be copied: <not defined>
+   Java Runtime: <not defined>
+   Source path of SAP HANA Studio repository: file:/media/sf_DATA_UNITS/HDB_STUDIO_LINUX_X86_64/studio/repository
+   Installation Path: /usr/sap/hdbstudio
+   Start SAP HANA Studio after installation: No
+   Feature: all
+   Studio features
+      Install features
+         SAP HANA Studio Administration version 2.3.5
+         SAP HANA Studio Application Development version 2.3.5
+         SAP HANA Studio Database Development version 2.3.5
+         SAP HANA Modeler - Import Metadata version 2.3.5
+         SAP HANA Modeler - Model Compare version 2.3.5
+   Software Components (216.22 MB)
+      Client Installer (83.44 MB)
+         make_id: <UNKNOWN MAKE ID>
+         buildstring: 1.00.120.024.1461933179
+      Studio Director (132.78 MB)
+         make_id: 0000
+         buildstring: 2.3.5
+
+Do you want to continue? (y/n): y
+</pre>
+
+Start HANA Studio
+* <code>cd /usr/sap/hdbstudio/</code>
+* <code>./hdbstudio</code>
+** Set Secure Storage password <code>123456</code>
+* Add System
+** Host Name <code>localhost</code>
+** Instance Number <code>10</code>
+** Authentication by database user <code>SYSTEM / (as above)</code>
 
