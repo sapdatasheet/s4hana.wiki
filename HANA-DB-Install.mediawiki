@@ -41,9 +41,13 @@ Do you want to continue? (y/n): y
 
 == Start and Stop DB ==
 
+Reference
+* [http://help.sap.com/saphelp_hanaplatform/helpdata/en/cb/db1298bb5710148fd6e6fb71038ba2/content.htm?frameset=/en/54/140b9ffdd34864a1a4f7e4cb31f698/frameset.htm&current_toc=/en/aa/c4bed2390045f59dd8fdeab3ffafb3/plain.htm&node_id=94 Start and Stop the SAP HANA System]
+
+Commands
 * <code>cd /usr/sap/H10/HDB10</code>
-* <code>HDB start</code>
-* <code>HDB stop</code>
+* <code>./HDB start</code>
+* <code>./HDB stop</code>
 
 
 == Install HANA Studio ==
