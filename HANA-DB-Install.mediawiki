@@ -39,6 +39,13 @@ Do you want to continue? (y/n): y
 </pre>
 * It will take several minutes for the installation. 
 
+== Start and Stop DB ==
+
+* <code>cd /usr/sap/H10/HDB10</code>
+* <code>HDB start</code>
+* <code>HDB stop</code>
+
+
 == Install HANA Studio ==
 * <code>cd /media/sf_DATA_UNITS/HDB_STUDIO_LINUX_X86_64</code>
 * <code>./hdbinst</code>
