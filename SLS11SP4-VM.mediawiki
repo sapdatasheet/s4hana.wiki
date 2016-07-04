@@ -10,6 +10,10 @@ Create an new VM with the following settings
 * Hard Drive - 1152GB (1TB + 128GB), or based on your requirement
 * CPU - 4, or based on your hardware.
 * Display Video Memory - 128 MB
+* Network NAT
+<pre>
+Host Port: 4022, Guest Port 22
+</pre>
 
 == SUSE Installation ==
 
