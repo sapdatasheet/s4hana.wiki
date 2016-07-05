@@ -1,9 +1,12 @@
-This page describes installation of SAP S/4HANA On-Premise 1511 in the HANA VM
+This page describes installation of SAP S/4HANA On-Premise 1511 in the HANA VM.
 
-Reference
-* [https://scn.sap.com/thread/3916168 S\4HANA On Premise New installation]
 
 = Installation =
+
+Reference
+* [https://scn.sap.com/thread/3855469 How to install sap S4HANA]
+* [https://scn.sap.com/thread/3916168 S\4HANA On Premise New installation]
+
 == SAP S/4HANA frontend ==
 
 * <code>cd /media/sf_swdc/SWDC-SWPM/SWPM10SP17_2-20009701-unzip</code>
