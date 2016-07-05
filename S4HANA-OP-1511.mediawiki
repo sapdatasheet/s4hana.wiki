@@ -13,9 +13,19 @@ Did not find this option unfortunately.
 
 == SAP S/4HANA frontend ==
 
+Install via Software Provisioning Manager (SWPM)
 * <code>cd /media/sf_swdc/SWDC-SWPM/SWPM10SP17_2-20009701-unzip</code>
 * <code>su root</code>
 * <code>./sapinst</code>
+
+Screen shots
+* [https://github.com/sapdatasheet/s4hana/blob/master/wiki/image/s4hana_op1511/abapfrontend-1-option.png]
+* [https://github.com/sapdatasheet/s4hana/blob/master/wiki/image/s4hana_op1511/abapfrontend-2-summary1.png]
+* [https://github.com/sapdatasheet/s4hana/blob/master/wiki/image/s4hana_op1511/abapfrontend-2-summary2.png]
+* [https://github.com/sapdatasheet/s4hana/blob/master/wiki/image/s4hana_op1511/abapfrontend-2-summary3.png]
+* [https://github.com/sapdatasheet/s4hana/blob/master/wiki/image/s4hana_op1511/abapfrontend-2-summary4.png]
+* [https://github.com/sapdatasheet/s4hana/blob/master/wiki/image/s4hana_op1511/abapfrontend-3-execute.png]
+* [https://github.com/sapdatasheet/s4hana/blob/master/wiki/image/s4hana_op1511/abapfrontend-3-complete.png]
 
 Start and Stop 
 * Start HANA DB First
@@ -49,6 +59,10 @@ Install the Add-on
 * TCode <code>SAINT</code>
 ** Run the import as background job
 ** Use <code>SM37</code> to monitor the background job.
+
+Screen Shots
+* [https://github.com/sapdatasheet/s4hana/blob/master/wiki/image/s4hana_op1511/fiori-addon.png]
+
 
 Save VM version 2
 
