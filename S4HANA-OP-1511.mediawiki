@@ -3,7 +3,7 @@ This page describes installation of SAP S/4HANA On-Premise 1511 SR1 in the HANA 
 Reference
 * [https://scn.sap.com/thread/3916168 S\4HANA On Premise New installation]
 
-== S/4HANA frontend ==
+== SAP S/4HANA frontend ==
 
 * <code>cd /media/sf_swdc/SWDC-SWPM/SWPM10SP17_2-20009701-unzip</code>
 * <code>su root</code>
@@ -43,14 +43,13 @@ Install the Add-on
 
 Save VM version 2
 
-== S/4HANA on-premise 1511 ==
+===  Language Pack Import ===
 
-* <code></code>
-* <code></code>
-* <code></code>
-* <code></code>
-* <code></code>
-* <code></code>
-* <code></code>
-* <code></code>
+
+
+== SAP S/4HANA Java ==
+
+We cannot install it in the same HANA DB since it is using the same schema name.
+Try to install it in another schema name.
+
 * <code></code>
