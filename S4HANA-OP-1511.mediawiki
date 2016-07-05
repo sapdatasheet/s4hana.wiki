@@ -34,10 +34,14 @@ Save VM version 1
 
 ===  Fiori add-on installation ===
 
-* <code></code>
-* <code></code>
-* <code></code>
-* <code></code>
+Setup Transport
+* TCode <code>STMS</code>
+
+Install the Add-on
+* TCode <code>SAINT</code>
+** Run the import as background job
+
+Save VM version 2
 
 == S/4HANA on-premise 1511 ==
 
