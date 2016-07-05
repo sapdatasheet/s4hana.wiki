@@ -10,13 +10,25 @@ Reference
 * <code>./sapinst</code>
 
 Start and Stop 
-* <code></code>
-* <code></code>
-* <code></code>
+* Start HANA DB First
+** <code>su h10adm</code>
+** <code>/usr/sap/H10/HDB10> ./HDB start</code>
+* Start ABAP Server
+** <code>su er1adm</code>
+** <code>startsap</code>
+* Stop ABAP Server
+** <code>su er1adm</code>
+** <code>stopsap</code>
+* Stop HANA DB Stop
+** <code>su h10adm</code>
+** <code>/usr/sap/H10/HDB10> ./HDB stop</code>
 
-SAP GUI 
-* <code></code>
-* <code></code>
+VM Settings
+* NAT Forward Ports <code>3200</code>, <code>3201</code>
+
+SAP GUI
+* <code>ER1 / 000</code>
+* <code>ddic / qwerty123456</code>
 
 Save VM version 1
 
