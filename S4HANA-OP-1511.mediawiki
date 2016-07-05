@@ -40,11 +40,17 @@ Setup Transport
 Install the Add-on
 * TCode <code>SAINT</code>
 ** Run the import as background job
+** Use <code>SM37</code> to monitor the background job.
 
 Save VM version 2
 
 ===  Language Pack Import ===
 
+Add a new language
+* TCode <code>I18N</code>
+
+Import language
+* TCode <code>SMLT</code>
 
 
 == SAP S/4HANA Java ==
