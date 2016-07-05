@@ -47,6 +47,9 @@ Save VM version 2
 
 ===  Language Pack Import ===
 
+Reference
+* [http://scn.sap.com/community/netweaver-administrator/blog/2012/12/10/installation-of-languages-on-sap-systems Installation of Languages on SAP systems]
+
 Add a new language
 * TCode <code>I18N</code>
 
